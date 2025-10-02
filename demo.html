@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beiges - Sweaters</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: #f3f3f3;
+      color: #111;
+    }
+
+    /* NAVBAR */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      font-size: 14px;
+    }
+    .nav-left, .nav-right {
+      display: flex;
+      gap: 28px;
+    }
+    .nav-center {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 2px;
+    }
+    header a {
+      text-decoration: none;
+      color: #111;
+    }
+    header a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO TEXT */
+    .hero {
+      position: relative;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .hero h1 {
+      font-size: 15vw;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1;
+      color: #111;
+      letter-spacing: -3px;
+      z-index: 0;
+    }
+
+    /* PRODUCT IMAGES */
+    .images {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -35%);
+      display: flex;
+      gap: 20px;
+      z-index: 1;
+    }
+    .images img {
+      width: 220px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 3px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    }
+    .images img:nth-child(2) {
+      margin-top: -50px;
+    }
+    .images img:nth-child(3) {
+      margin-top: 40px;
+    }
+
+    /* PRODUCT DETAILS LEFT */
+    .details {
+      position: absolute;
+      top: 55%;
+      left: 60px;
+      width: 220px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .details strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* FOOTER TEXT */
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px;
+      margin-top: 420px;
+      font-size: 14px;
+    }
+    .footer a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer em {
+      font-style: italic;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .hero h1 {
+        font-size: 20vw;
+      }
+      .images {
+        position: relative;
+        transform: none;
+        margin-top: 20px;
+      }
+      .details {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin: 20px auto;
+      }
+      .footer {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="nav-left">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Lookbook</a>
+    </div>
+    <div class="nav-center">BEIGES</div>
+    <div class="nav-right">
+      <a href="#">About</a>
+      <a href="#">News</a>
+      <a href="#">Cart</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Sweaters</h1>
+    <div class="images">
+      <img src="https://picsum.photos/220/300?random=1" alt="model 1">
+      <img src="https://picsum.photos/220/300?random=2" alt="model 2">
+      <img src="https://picsum.photos/220/300?random=3" alt="model 3">
+    </div>
+    <div class="details">
+      <p><strong>Product details:</strong> The designs convey a bohemian feeling, full of refined details and luxurious materials.</p>
+      <p><strong>Material:</strong> 100% cotton</p>
+    </div>
+  </section>
+
+  <!-- FOOTER SECTION -->
+  <div class="footer">
+    <div><em>New collection</em></div>
+    <div><a href="#">Shop the look →</a></div>
+  </div>
+
+</body>
+</html>
